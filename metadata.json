@@ -1,0 +1,6 @@
+{
+  "name": "DRYFT Studio — Mughalsarai Gen Z Streetwear",
+  "description": "Affordable Gen Z baggy jeans, heavyweight 240 GSM oversized tees, styling reels, and same-day local delivery in Mughalsarai, Chandauli.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
